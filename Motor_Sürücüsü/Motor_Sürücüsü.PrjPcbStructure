@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=Top_Sheet.SchDoc|SheetNumber=1
+Record=SheetSymbol|SourceDocument=Top_Sheet.SchDoc|Designator=U_Güç_Devresi|SchDesignator=U_Güç_Devresi|FileName=Güç_Devresi.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=Güç_Devresi.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=Top_Sheet.SchDoc|Designator=U_MCU|SchDesignator=U_MCU|FileName=MCU.SchDoc|SheetNumber=4|SymbolType=Normal|RawFileName=MCU.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=Top_Sheet.SchDoc|Designator=U_Motor_Sürücüsü|SchDesignator=U_Motor_Sürücüsü|FileName=Motor_Sürücüsü.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=Motor_Sürücüsü.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
