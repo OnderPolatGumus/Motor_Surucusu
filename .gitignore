@@ -1,0 +1,23 @@
+# Altium Designer - History
+History/
+__Previews/
+
+# Generated Outputs
+Project Outputs*/
+Project Logs*/
+
+# Temporary Files
+*.SchDocPreview
+*.PcbDocPreview
+*.PcbDoc.htm
+*.PrjPcbStructure
+*.PrjPCBStructure
+.~lock.*
+
+# Log Files
+debug.log
+Status Report.txt
+
+# Windows
+Thumbs.db
+Desktop.ini
